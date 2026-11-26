@@ -248,6 +248,7 @@ Commits use the [Conventional Commits](https://www.conventionalcommits.org) form
 
 ## Author
 
-**monorepo-template** © [Xat](https://github.com/withxat). Authored and maintained by Xat with help from [contributors](https://github.com/withxat/monorepo-template/graphs/contributors).
+**monorepo-template** © [Xat](https://github.com/withxat), released under the [MIT](LICENSE) License.<br>
+Authored and maintained by Xat with help from contributors ([list](https://github.com/withxat/monorepo-template/graphs/contributors)).
 
-[Blog](https://blog.xat.sh) · GitHub [@withxat](https://github.com/withxat) · Telegram [@withxat](https://t.me/withxat) · X [@withxat](https://x.com/withxat) · [i@xat.sh](mailto:i@xat.sh)
+> [Blog](https://xat.sh) · GitHub [@withxat](https://github.com/withxat) · Telegram [@withxat](https://t.me/withxat) · X [@withxat](https://x.com/withxat) · Email [i@xat.sh](mailto:i@xat.sh)

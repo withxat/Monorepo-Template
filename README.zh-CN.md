@@ -246,12 +246,9 @@ Lefthook 会并行运行两个 pre-commit 任务：
 
 提交信息使用 [Conventional Commits](https://www.conventionalcommits.org) 格式。
 
-## License
-
-[MIT](LICENSE)
-
 ## 作者
 
-**monorepo-template** © [Xat](https://github.com/withxat)。由 Xat 创建并维护，感谢所有[贡献者](https://github.com/withxat/monorepo-template/graphs/contributors)。
+**monorepo-template** © [Xat](https://github.com/withxat)，基于 [MIT](LICENSE) 许可证发布。<br>
+由 Xat 与贡献者共同维护（[贡献者列表](https://github.com/withxat/monorepo-template/graphs/contributors)）。
 
-[博客](https://blog.xat.sh) · GitHub [@withxat](https://github.com/withxat) · Telegram [@withxat](https://t.me/withxat) · X [@withxat](https://x.com/withxat) · [i@xat.sh](mailto:i@xat.sh)
+> [Blog](https://xat.sh) · GitHub [@withxat](https://github.com/withxat) · Telegram [@withxat](https://t.me/withxat) · X [@withxat](https://x.com/withxat) · Email [i@xat.sh](mailto:i@xat.sh)
